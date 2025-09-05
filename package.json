@@ -1,0 +1,16 @@
+{
+  "name": "mcp-server-jenkins",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for Jenkins CI/CD integration",
+  "main": "src/index.py",
+  "scripts": {
+    "start": "python src/index.py",
+    "dev": "python src/index.py"
+  },
+  "keywords": ["mcp", "jenkins", "ci-cd", "model-context-protocol"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "mcp": "^1.0.0"
+  }
+}
